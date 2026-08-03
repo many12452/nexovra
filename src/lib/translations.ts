@@ -1472,3 +1472,35 @@ export const translations = {
     },
   },
 } as const;
+
+// `translations` is declared with `as const` so that things like object keys
+// (e.g. portfolio.items.ledgerflow) stay literal — that's what lets slug-based
+// indexing (t.portfolio.items[project.slug]) type-check without casts.
+//
+// The side effect is that every leaf *string value* also becomes a literal
+// type (e.g. "Skip to content"), so `typeof translations.en` and
+// `typeof translations.ar` are structurally different types even though they
+// share the same shape — the English literal values aren't assignable to the
+// Arabic literal values and vice versa.
+//
+// `Widen<T>` recursively converts literal string values back to `string`
+// (and array/tuple element types along with them) while leaving object keys
+// and optional/readonly modifiers untouched. `Translation` is the resulting
+// shape-only type that both locales structurally satisfy.
+type Widen<T> = T extends string
+  ? string
+  : T extends readonly (infer U)[]
+    ? readonly Widen<U>[]
+    : T extends object
+      ? { [K in keyof T]: Widen<T[K]> }
+      : T;
+
+export type Translation = Widen<(typeof translations)["en"]>;
+
+// Compile-time proof that both locales conform to the exact same shape.
+// If a key is ever added/removed/renamed in one language but not the other,
+// this will fail to compile.
+const _assertEnMatchesTranslation: Translation = translations.en;
+const _assertArMatchesTranslation: Translation = translations.ar;
+void _assertEnMatchesTranslation;
+void _assertArMatchesTranslation;

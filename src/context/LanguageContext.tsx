@@ -7,12 +7,12 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { translations, languageMeta, type Language } from "@/lib/translations";
+import { translations, languageMeta, type Language, type Translation } from "@/lib/translations";
 
 type LanguageContextValue = {
   language: Language;
   setLanguage: (lang: Language) => void;
-  t: (typeof translations)["en"];
+  t: Translation;
   dir: "ltr" | "rtl";
 };
 
