@@ -11,7 +11,6 @@ export default function Footer() {
       title: t.footer.company,
       links: [
         { href: "/about", label: t.footer.about },
-        { href: "/portfolio", label: t.footer.portfolio },
         { href: "/contact", label: t.footer.contact },
       ],
     },

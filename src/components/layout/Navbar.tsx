@@ -19,7 +19,6 @@ export default function Navbar() {
     { href: "/about", label: t.nav.about },
     { href: "/services", label: t.nav.services },
     { href: "/pricing", label: t.nav.pricing },
-    { href: "/portfolio", label: t.nav.portfolio },
     { href: "/faq", label: t.nav.faq },
   ];
 

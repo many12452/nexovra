@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/components/data/services";
-import { portfolioProjects } from "@/components/data/portfolio";
 
 const baseUrl = "https://nexovra.ai";
 
@@ -10,7 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/services",
     "/pricing",
-    "/portfolio",
     "/faq",
     "/contact",
     "/privacy-policy",
@@ -29,12 +27,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const portfolioRoutes = portfolioProjects.map((p) => ({
-    url: `${baseUrl}/portfolio/${p.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.6,
-  }));
-
-  return [...staticRoutes, ...serviceRoutes, ...portfolioRoutes];
+  return [...staticRoutes, ...serviceRoutes];
 }
