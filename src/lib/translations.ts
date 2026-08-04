@@ -526,7 +526,7 @@ export const translations = {
           "Tell us what you\u2019re building and where the friction is. We\u2019ll follow up with next steps and, if it\u2019s a fit, a proposed scope.",
       },
       info: [
-        { label: "Email", value: "hello@nexovra.ai" },
+        { label: "Email", value: "hello@nexovra.net" },
         { label: "Response time", value: "Within 1 business day" },
         { label: "Based in", value: "Remote-first, worldwide" },
       ],
@@ -643,7 +643,7 @@ export const translations = {
           {
             id: "contact",
             title: "10. Contact us",
-            paragraphs: ["If you have questions about this Privacy Policy, contact us at hello@nexovra.ai."],
+            paragraphs: ["If you have questions about this Privacy Policy, contact us at hello@nexovra.net."],
           },
         ] as LegalSection[],
       },
@@ -729,7 +729,7 @@ export const translations = {
           {
             id: "contact",
             title: "11. Contact us",
-            paragraphs: ["Questions about these Terms of Service can be sent to hello@nexovra.ai."],
+            paragraphs: ["Questions about these Terms of Service can be sent to hello@nexovra.net."],
           },
         ] as LegalSection[],
       },
@@ -1251,7 +1251,7 @@ export const translations = {
           "\u0623\u062e\u0628\u0631\u0646\u0627 \u0645\u0627 \u0627\u0644\u0630\u064a \u062a\u0628\u0646\u064a\u0647 \u0648\u0623\u064a\u0646 \u062a\u0643\u0645\u0646 \u0627\u0644\u0639\u0642\u0628\u0627\u062a. \u0633\u0646\u062a\u0648\u0627\u0635\u0644 \u0645\u0639\u0643 \u0628\u0627\u0644\u062e\u0637\u0648\u0627\u062a \u0627\u0644\u062a\u0627\u0644\u064a\u0629\u060c \u0648\u0625\u0630\u0627 \u0643\u0627\u0646 \u0645\u0646\u0627\u0633\u0628\u064b\u0627\u060c \u0628\u0627\u0642\u062a\u0631\u0627\u062d \u0646\u0637\u0627\u0642 \u0639\u0645\u0644.",
       },
       info: [
-        { label: "\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a", value: "hello@nexovra.ai" },
+        { label: "\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a", value: "hello@nexovra.net" },
         { label: "\u0648\u0642\u062a \u0627\u0644\u0627\u0633\u062a\u062c\u0627\u0628\u0629", value: "\u062e\u0644\u0627\u0644 \u064a\u0648\u0645 \u0639\u0645\u0644 \u0648\u0627\u062d\u062f" },
         { label: "\u0627\u0644\u0645\u0642\u0631", value: "\u0639\u0645\u0644 \u0639\u0646 \u0628\u064f\u0639\u062f \u0641\u064a \u062c\u0645\u064a\u0639 \u0623\u0646\u062d\u0627\u0621 \u0627\u0644\u0639\u0627\u0644\u0645" },
       ],
@@ -1373,7 +1373,7 @@ export const translations = {
           {
             id: "contact",
             title: "10. \u062a\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627",
-            paragraphs: ["\u0625\u0630\u0627 \u0643\u0627\u0646\u062a \u0644\u062f\u064a\u0643 \u0623\u0633\u0626\u0644\u0629 \u062d\u0648\u0644 \u0633\u064a\u0627\u0633\u0629 \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629 \u0647\u0630\u0647\u060c \u062a\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627 \u0639\u0644\u0649 hello@nexovra.ai."],
+            paragraphs: ["\u0625\u0630\u0627 \u0643\u0627\u0646\u062a \u0644\u062f\u064a\u0643 \u0623\u0633\u0626\u0644\u0629 \u062d\u0648\u0644 \u0633\u064a\u0627\u0633\u0629 \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629 \u0647\u0630\u0647\u060c \u062a\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627 \u0639\u0644\u0649 hello@nexovra.net."],
           },
         ] as LegalSection[],
       },
@@ -1459,7 +1459,7 @@ export const translations = {
           {
             id: "contact",
             title: "11. \u062a\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627",
-            paragraphs: ["\u064a\u0645\u0643\u0646 \u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062d\u0648\u0644 \u0634\u0631\u0648\u0637 \u0627\u0644\u062e\u062f\u0645\u0629 \u0647\u0630\u0647 \u0625\u0644\u0649 hello@nexovra.ai."],
+            paragraphs: ["\u064a\u0645\u0643\u0646 \u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062d\u0648\u0644 \u0634\u0631\u0648\u0637 \u0627\u0644\u062e\u062f\u0645\u0629 \u0647\u0630\u0647 \u0625\u0644\u0649 hello@nexovra.net."],
           },
         ] as LegalSection[],
       },
