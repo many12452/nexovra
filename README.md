@@ -127,13 +127,13 @@ launch:
       if you evolve the visual identity further (current versions are placeholders generated
       to match the brand palette).
 - [ ] Update `metadataBase` / canonical URLs in `layout.tsx` and `sitemap.ts` if the final
-      domain differs from `nexovra.ai`.
+      domain differs from `nexovra.net`.
 
 ---
 
 ## Future roadmap
 
 - Client portal (project status, invoices, deliverables)
-- First in-house SaaS product under `app.nexovra.ai`, with Stripe subscriptions live
+- First in-house SaaS product under `app.nexovra.net`, with Stripe subscriptions live
 - Public API + developer docs subdomain
 - Blog and Careers sections (CMS-connected)

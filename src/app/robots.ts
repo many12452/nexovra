@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://nexovra.ai/sitemap.xml",
+    sitemap: "https://nexovra.net/sitemap.xml",
   };
 }

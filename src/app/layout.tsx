@@ -33,7 +33,7 @@ const tajawal = Tajawal({
   display: "swap",
 });
 
-const siteUrl = "https://nexovra.ai";
+const siteUrl = "https://nexovra.net";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

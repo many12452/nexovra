@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/components/data/services";
 
-const baseUrl = "https://nexovra.ai";
+const baseUrl = "https://nexovra.net";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
