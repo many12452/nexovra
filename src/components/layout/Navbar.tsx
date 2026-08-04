@@ -42,7 +42,11 @@ export default function Navbar() {
     >
       <nav className="container-px mx-auto flex h-18 max-w-7xl items-center justify-between py-4">
         <Link href="/" className="flex items-center gap-2 font-display text-xl font-bold tracking-tight">
-          <span className="inline-block h-2.5 w-2.5 rounded-full bg-brand-gradient shadow-glow" />
+          <img
+            src="/logo-mark.png"
+            alt="Nexovra"
+            className="h-8 w-8 shrink-0 rounded-lg shadow-glow md:h-9 md:w-9"
+          />
           Nexovra
         </Link>
 
