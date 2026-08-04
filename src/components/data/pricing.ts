@@ -13,13 +13,13 @@ export type PricingPlan = {
 export const pricingPlans: PricingPlan[] = [
   {
     id: "starter",
-    monthlyPrice: 99,
-    annualPrice: 82,
+    monthlyPrice: 399,
+    annualPrice: 331,
   },
   {
     id: "professional",
-    monthlyPrice: 299,
-    annualPrice: 249,
+    monthlyPrice: 799,
+    annualPrice: 663,
     featured: true,
   },
   {
